@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+*.pyc
+.DS_Store
+*.pdf
+test_*.py
+verify_*.py
+audit_*.py
+GRADING_SAFETY_*
